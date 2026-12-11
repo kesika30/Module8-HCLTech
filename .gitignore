@@ -1,7 +1,23 @@
-﻿bin/
+
+# Build output
+bin/
 obj/
+
+# Visual Studio
 .vs/
 *.user
 *.suo
+*.csproj.user
 
-.vs/
+# Logs
+logs/
+*.log
+student-api-*.txt
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
